@@ -13,5 +13,5 @@ pycparser==2.21
 PyJWT==2.4.0
 PyMySQL==1.0.2
 requests==2.27.1
-sqlparse==0.4.2
+sqlparse==0.5.4
 urllib3==1.26.9
